@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cmd25pdcjtk7e"]
+
+[ext_resource type="Texture2D" uid="uid://cdep2vk584jxo" path="res://icon.svg" id="1_erdx2"]
+[ext_resource type="Script" uid="uid://d0i2vmn461ymh" path="res://spinning_head.gd" id="2_erdx2"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=2042920477]
+process_mode = 3
+position = Vector2(569, 344)
+texture = ExtResource("1_erdx2")
+script = ExtResource("2_erdx2")
