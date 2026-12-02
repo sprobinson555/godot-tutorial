@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dhmdgn0s6d6j0"]
+
+[ext_resource type="PackedScene" uid="uid://cmd25pdcjtk7e" path="res://spinning_head.tscn" id="1_tt30a"]
+
+[node name="Node2D" type="Node2D" unique_id=572505849]
+
+[node name="Button" type="Button" parent="." unique_id=1241149832]
+offset_left = 87.0
+offset_top = 76.0
+offset_right = 444.0
+offset_bottom = 226.0
+theme_override_font_sizes/font_size = 42
+text = "toggle motion"
+
+[node name="Sprite2D" parent="." unique_id=2042920477 instance=ExtResource("1_tt30a")]
+position = Vector2(642, 495.00003)
+scale = Vector2(1.5, 1.5)
+
+[node name="Timer" type="Timer" parent="Sprite2D" unique_id=515591490]
+autostart = true
+
+[connection signal="pressed" from="Button" to="Sprite2D" method="_on_button_pressed"]

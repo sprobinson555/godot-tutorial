@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Hello World"
-run/main_scene="uid://c236cq2n46gaa"
+run/main_scene="uid://dhmdgn0s6d6j0"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
